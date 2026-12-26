@@ -1,91 +1,179 @@
 # 🌱 AgroLink — Plataforma Digital de Conexão Agrícola
 
-**AgroLink** é uma plataforma digital desenvolvida com o objectivo de aproximar produtores agrícolas, camionistas, empresas e consumidores, facilitando a comercialização de produtos agrícolas e o acesso a serviços de transporte em Angola.
+**Conectando produtores, compradores e transportadores através da tecnologia.**
 
-A plataforma procura contribuir para a modernização do sector agrícola através da tecnologia, promovendo a ligação entre quem produz, quem transporta e quem compra.
+O **AgroLink** é uma plataforma web desenvolvida para facilitar a comercialização de produtos agrícolas e aproximar os principais intervenientes da cadeia de abastecimento em Angola.
 
-## 🎯 Objectivo do Projecto
+A solução permite conectar produtores agrícolas, empresas, consumidores e camionistas num único ambiente digital, promovendo oportunidades de negócio, comunicação e acesso a serviços de transporte.
 
-Criar um ecossistema digital que facilite a comercialização de produtos agrícolas, reduza dificuldades de distribuição e melhore a comunicação entre os diferentes intervenientes da cadeia de abastecimento.
+O projecto procura contribuir para a transformação digital do sector agrícola angolano, utilizando tecnologias web para responder a desafios reais de comercialização e distribuição.
 
-## 🚀 Principais Funcionalidades
+---
 
-- **Gestão de utilizadores:** registo e autenticação de diferentes tipos de utilizadores.
-- **Gestão de produtos:** publicação, consulta e gestão de produtos agrícolas.
-- **Negociação:** comunicação entre produtores e potenciais compradores.
-- **Gestão de pedidos:** criação e acompanhamento de pedidos.
-- **Transporte agrícola:** ligação entre produtores e camionistas.
-- **Mensagens:** comunicação entre os utilizadores da plataforma.
-- **Notificações:** acompanhamento de actividades e actualizações.
-- **Inteligência Artificial:** módulo dedicado a monitoramento, previsões e recomendações agrícolas.
+## 🎯 Objectivo do projecto
 
-## 👥 Tipos de Utilizadores
+Desenvolver uma solução digital que facilite a ligação entre quem produz, quem compra e quem transporta produtos agrícolas, contribuindo para:
 
-| Utilizador | Descrição |
+- Melhorar a divulgação e comercialização de produtos agrícolas.
+- Facilitar o contacto e a negociação entre produtores e compradores.
+- Aproximar produtores de prestadores de serviços de transporte.
+- Melhorar o acompanhamento de pedidos e entregas.
+- Promover a utilização da tecnologia no sector agrícola.
+
+## 🚀 Principais funcionalidades
+
+### 👨‍🌾 Gestão de produtores
+- Registo e gestão de contas.
+- Publicação de produtos agrícolas.
+- Gestão de quantidades e preços.
+- Gestão do stock disponível.
+
+### 🏢 Empresas e consumidores
+- Consulta de produtos publicados.
+- Realização e acompanhamento de pedidos.
+- Comunicação e negociação com produtores.
+
+### 🚚 Gestão de transportes
+- Disponibilização de serviços de transporte.
+- Ligação entre produtores e camionistas.
+- Negociação de fretes.
+- Acompanhamento do estado dos transportes.
+- Histórico de movimentações e entregas.
+
+### 💬 Comunicação
+- Sistema de mensagens entre utilizadores.
+- Conversas relacionadas com negociações.
+- Acompanhamento das actividades da plataforma.
+
+### 🤖 Módulo de apoio agrícola inteligente
+O projecto inclui uma estrutura dedicada à utilização de dados agrícolas, com foco em recomendações, previsões e informações que podem apoiar a actividade dos produtores.
+
+---
+
+## 👥 Tipos de utilizadores
+
+| Perfil | Responsabilidades |
 |---|---|
-| Produtor | Publica produtos agrícolas, quantidades e preços. |
-| Camionista | Disponibiliza serviços de transporte de mercadorias. |
-| Empresa/Consumidor | Consulta produtos e estabelece negociações com produtores. |
+| Produtor | Publica produtos, gere quantidades e preços e recebe pedidos. |
+| Camionista | Disponibiliza serviços de transporte e acompanha fretes. |
+| Empresa/Consumidor | Consulta produtos, realiza pedidos e negoceia com produtores. |
 
-## 🛠️ Tecnologias Utilizadas
+---
 
-- PHP
-- MySQL
-- HTML5
-- CSS3
-- JavaScript
-- Apache (WAMP Server)
+## 🛠️ Tecnologias utilizadas
 
-## 📁 Estrutura do Projecto
+| Tecnologia | Aplicação |
+|---|---|
+| PHP | Lógica de negócio e processamento no servidor |
+| MySQL | Gestão e armazenamento de dados |
+| HTML5 | Estrutura das páginas |
+| CSS3 | Estilização e apresentação visual |
+| JavaScript | Interactividade no frontend |
+| Apache | Servidor web através do WAMP |
+
+## 🏗️ Estrutura do projecto
 
 ```text
 AgroLink/
+│
 ├── app/
-│   ├── controllers/
-│   ├── core/
-│   ├── helpers/
-│   ├── models/
-│   └── views/
-├── config/
+│   ├── controllers/    # Controladores da aplicação
+│   ├── core/           # Componentes centrais
+│   ├── helpers/        # Funções auxiliares
+│   ├── models/         # Modelos e acesso aos dados
+│   └── views/          # Interfaces da aplicação
+│
+├── config/             # Configurações locais
+│
 ├── database/
-│   └── migrations/
+│   └── migrations/     # Migrações SQL
+│
 ├── public/
-│   ├── assets/
-│   ├── js/
-│   └── index.php
+│   ├── assets/         # Recursos visuais e CSS
+│   ├── js/             # Scripts JavaScript
+│   └── index.php       # Ponto de entrada
+│
 ├── .gitignore
 └── README.md
 ```
 
-## ⚙️ Instalação
+## ⚙️ Instalação e execução
 
-1. Instalar o WAMP Server.
-2. Clonar este repositório:
+### 1. Requisitos
+
+Antes de executar o projecto, é necessário ter:
+
+- Windows, Linux ou outro sistema compatível.
+- PHP.
+- MySQL.
+- Apache.
+- WAMP Server ou ambiente equivalente.
+- Git.
+
+### 2. Clonar o repositório
 
 ```bash
 git clone https://github.com/Jose-M95/AgroLink.git
 ```
 
-3. Colocar o projecto no directório `www` do WAMP.
-4. Criar uma base de dados MySQL.
-5. Configurar localmente as credenciais da base de dados.
-6. Importar as migrações SQL necessárias.
-7. Iniciar os serviços Apache e MySQL.
-8. Aceder à aplicação através do navegador.
+### 3. Configurar o ambiente
 
-## 🔐 Segurança
+Coloca a pasta do projecto no directório `www` do WAMP Server.
 
-As credenciais da base de dados devem ser configuradas localmente e nunca publicadas no repositório.
+### 4. Criar a base de dados
 
-## 📌 Estado do Projecto
+Acede ao phpMyAdmin, cria a base de dados MySQL e importa os scripts SQL disponibilizados na pasta `database/migrations/`, respeitando a ordem das migrações.
 
-Em desenvolvimento.
+### 5. Configurar a ligação à base de dados
 
-## 👨‍💻 Desenvolvimento
+Cria localmente o ficheiro de configuração `config/database.php`, utilizando as credenciais do teu ambiente MySQL.
 
-Projecto desenvolvido como iniciativa de aplicação prática de conhecimentos de Engenharia Informática, desenvolvimento web, gestão de bases de dados e tecnologias aplicadas ao sector agrícola.
+**Importante:** as credenciais e chaves privadas devem permanecer fora do repositório público.
 
-**GitHub:** [@Jose-M95](https://github.com/Jose-M95)
+### 6. Executar a aplicação
+
+Inicia os serviços Apache e MySQL no WAMP Server.
+
+Abre o navegador e acede ao endereço local correspondente à pasta pública do projecto:
+
+```text
+http://localhost/AgroLink/public/
+```
+
+Ajusta o endereço caso o nome da pasta ou a configuração local sejam diferentes.
+
+---
+
+## 💡 Competências técnicas demonstradas
+
+O desenvolvimento do AgroLink envolve a aplicação prática de conhecimentos em:
+
+- Desenvolvimento web com PHP.
+- Modelação e gestão de bases de dados relacionais.
+- Operações CRUD.
+- Organização de código com separação entre modelos, controladores e interfaces.
+- Implementação de regras de negócio.
+- Gestão de sessões e autenticação.
+- Desenvolvimento de funcionalidades de negociação e transporte.
+- Integração entre frontend e backend.
+- Controlo de versões com Git e GitHub.
+- Resolução de problemas e testes funcionais.
+
+## 👨‍💻 Desenvolvedor
+
+**José Augusto Paixão Miguel**
+
+Estudante de Engenharia Informática | Desenvolvedor Web
+
+Interesses profissionais:
+- Desenvolvimento de software.
+- Desenvolvimento web.
+- Bases de dados.
+- Redes de computadores e tecnologias de informação.
+
+**GitHub:** [Jose-M95](https://github.com/Jose-M95)
+
+**Repositório do projecto:** [AgroLink](https://github.com/Jose-M95/AgroLink)
 
 ---
 
