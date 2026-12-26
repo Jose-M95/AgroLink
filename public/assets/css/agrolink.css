@@ -1555,3 +1555,42 @@ a.stat-footer:hover {
         transition: none;
     }
 }
+/* ÍCONES PROFISSIONAIS AGROLINK */
+
+.agro-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    line-height: 1;
+}
+
+.agro-stat-icon .agro-icon {
+    font-size: 21px;
+}
+
+.agro-product-icon .agro-icon {
+    font-size: 25px;
+}
+
+.agro-mini-icon .agro-icon {
+    font-size: 18px;
+}
+
+.agro-progress-icon .agro-icon {
+    font-size: 20px;
+}
+
+.agro-badge .agro-icon {
+    font-size: 14px;
+    margin-right: 5px;
+}
+
+.agro-brand .agro-icon {
+    font-size: 15px;
+    margin-right: 5px;
+}
+
+.agro-route-truck .agro-icon {
+    font-size: 22px;
+}

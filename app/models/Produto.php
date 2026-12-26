@@ -69,10 +69,25 @@ class Produto extends Model {
         return $stmt->fetchAll();
     }
     
-    // Diminuir estoque
-    public function diminuirEstoque($id, $quantidade) {
-        $stmt = $this->db->prepare("UPDATE {$this->table} SET quantidade_ton = quantidade_ton - :quant WHERE id = :id AND quantidade_ton >= :quant");
-        return $stmt->execute(['quant' => $quantidade, 'id' => $id]);
+// Diminuir estoque
+public function diminuirEstoque($id, $quantidade) {
+
+    if (!is_numeric($quantidade) || $quantidade <= 0) {
+        return false;
     }
-}
-?>
+
+    $sql = "UPDATE {$this->table}
+            SET quantidade_ton = quantidade_ton - :quantidade
+            WHERE id = :id
+            AND quantidade_ton >= :quantidade_verificar";
+
+    $stmt = $this->db->prepare($sql);
+
+    return $stmt->execute([
+        'quantidade' => $quantidade,
+        'id' => $id,
+        'quantidade_verificar' => $quantidade
+    ]);
+ }
+
+}?>
