@@ -55,12 +55,6 @@
             Não tem conta? 
             <a href="index.php?route=register" class="text-green-600 hover:text-green-700 font-semibold">Cadastre-se</a>
         </p>
-        
-        <div class="mt-6 pt-4 border-t text-center text-sm text-gray-500">
-            <p>Contas de teste:</p>
-            <p>produtor@agrolink.com | empresa@agrolink.com | camionista@agrolink.com</p>
-            <p>Senha: 123456</p>
-        </div>
     </div>
 </body>
 </html>
