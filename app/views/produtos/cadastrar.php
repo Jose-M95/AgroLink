@@ -1,85 +1,240 @@
+
 <?php require_once __DIR__ . '/../partials/header.php'; ?>
 
-<div class="bg-white rounded-lg shadow p-6 max-w-2xl mx-auto">
-    <h2 class="text-2xl font-bold text-gray-800 mb-6">➕ Cadastrar Novo Produto</h2>
-    
-    <form action="index.php?route=produtos_cadastrar" method="POST" class="space-y-4">
-        <div>
-            <label class="block text-gray-700 text-sm font-bold mb-2" for="nome">
-                Nome do Produto *
-            </label>
-            <input type="text" name="nome" id="nome" required
-                   class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-500">
+<div class="cadastro-produto-page">
+
+    <!-- CABEÇALHO -->
+    <div class="cadastro-page-heading">
+        <div class="cadastro-heading-icon">
+            <i class="bi bi-box-seam"></i>
         </div>
-        
+
         <div>
-            <label class="block text-gray-700 text-sm font-bold mb-2" for="categoria">
-                Categoria *
-            </label>
-            <select name="categoria" id="categoria" required
-                    class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-500">
-                <option value="">Selecione...</option>
-                <option value="Grãos">🌽 Grãos</option>
-                <option value="Leguminosas">🫘 Leguminosas</option>
-                <option value="Raízes">🥔 Raízes</option>
-                <option value="Frutas">🍎 Frutas</option>
-                <option value="Legumes">🥬 Legumes</option>
-                <option value="Outros">📦 Outros</option>
-            </select>
+            <span class="cadastro-eyebrow">ÁREA DO PRODUTOR</span>
+            <h1>Cadastrar novo produto</h1>
+            <p>Adicione os seus produtos e apresente as suas ofertas ao mercado.</p>
         </div>
-        
-        <div>
-            <label class="block text-gray-700 text-sm font-bold mb-2" for="descricao">
-                Descrição
-            </label>
-            <textarea name="descricao" id="descricao" rows="3"
-                      class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-500"></textarea>
-        </div>
-        
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    </div>
+
+    <!-- CARTÃO DO FORMULÁRIO -->
+    <div class="cadastro-produto-card">
+
+        <div class="cadastro-card-header">
             <div>
-                <label class="block text-gray-700 text-sm font-bold mb-2" for="preco_ton">
-                    Preço por Tonelada (Kz) *
-                </label>
-                <input type="number" name="preco_ton" id="preco_ton" required step="0.01" min="0.01"
-                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-500">
+                <h4>Informações do produto</h4>
+                <p>Preencha os campos abaixo para publicar o seu produto.</p>
             </div>
-            
-            <div>
-                <label class="block text-gray-700 text-sm font-bold mb-2" for="quantidade_ton">
-                    Quantidade Disponível (toneladas) *
-                </label>
-                <input type="number" name="quantidade_ton" id="quantidade_ton" required step="0.1" min="0.1"
-                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-500">
+
+            <span class="cadastro-required-note">
+                * Campos obrigatórios
+            </span>
+        </div>
+
+        <form action="index.php?route=produtos_cadastrar" method="POST">
+
+            <!-- IDENTIFICAÇÃO -->
+            <div class="cadastro-section">
+                <div class="cadastro-section-title">
+                    <span class="cadastro-section-number">01</span>
+                    <div>
+                        <h5>Identificação</h5>
+                        <p>Informe os dados principais do produto.</p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+                        <label for="nome" class="form-label">
+                            Nome do produto <span>*</span>
+                        </label>
+
+                        <div class="cadastro-input-icon">
+                            <i class="bi bi-basket"></i>
+                            <input
+                                type="text"
+                                name="nome"
+                                id="nome"
+                                class="form-control"
+                                placeholder="Ex.: Milho, Feijão, Batata..."
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="categoria" class="form-label">
+                            Categoria <span>*</span>
+                        </label>
+
+                        <select
+                            name="categoria"
+                            id="categoria"
+                            class="form-select"
+                            required
+                        >
+                            <option value="">Selecione uma categoria</option>
+                            <option value="Grãos">🌽 Grãos</option>
+                            <option value="Leguminosas">🫘 Leguminosas</option>
+                            <option value="Raízes">🥔 Raízes</option>
+                            <option value="Frutas">🍎 Frutas</option>
+                            <option value="Legumes">🥬 Legumes</option>
+                            <option value="Outros">📦 Outros</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="descricao" class="form-label">
+                            Descrição do produto
+                        </label>
+
+                        <textarea
+                            name="descricao"
+                            id="descricao"
+                            class="form-control cadastro-textarea"
+                            rows="4"
+                            placeholder="Descreva o produto, a sua qualidade e outras informações importantes..."
+                        ></textarea>
+
+                        <small class="cadastro-help-text">
+                            Uma boa descrição ajuda os compradores a conhecer melhor a sua oferta.
+                        </small>
+                    </div>
+
+                </div>
             </div>
-        </div>
-        
-        <div>
-            <label class="block text-gray-700 text-sm font-bold mb-2" for="regiao">
-                Região *
-            </label>
-            <select name="regiao" id="regiao" required
-                    class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-500">
-                <option value="">Selecione...</option>
-                <option value="Huíla">Huíla</option>
-                <option value="Luanda">Luanda</option>
-                <option value="Benguela">Benguela</option>
-                <option value="Huambo">Huambo</option>
-                <option value="Bié">Bié</option>
-                <option value="Namibe">Namibe</option>
-                <option value="Cuanza Sul">Cuanza Sul</option>
-            </select>
-        </div>
-        
-        <div class="flex space-x-4 pt-4">
-            <button type="submit" class="bg-green-600 text-white font-bold py-2 px-6 rounded-lg hover:bg-green-700 transition">
-                ✅ Cadastrar Produto
-            </button>
-            <a href="index.php?route=produtos" class="bg-gray-400 text-white font-bold py-2 px-6 rounded-lg hover:bg-gray-500 transition">
-                Cancelar
-            </a>
-        </div>
-    </form>
+
+            <div class="cadastro-section-divider"></div>
+
+            <!-- PREÇO E QUANTIDADE -->
+            <div class="cadastro-section">
+                <div class="cadastro-section-title">
+                    <span class="cadastro-section-number">02</span>
+                    <div>
+                        <h5>Preço e disponibilidade</h5>
+                        <p>Indique o valor e a quantidade disponível para venda.</p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+                        <label for="preco_ton" class="form-label">
+                            Preço por tonelada (Kz) <span>*</span>
+                        </label>
+
+                        <div class="cadastro-input-icon">
+                            <i class="bi bi-cash-coin"></i>
+                            <input
+                                type="number"
+                                name="preco_ton"
+                                id="preco_ton"
+                                class="form-control"
+                                placeholder="Ex.: 150000"
+                                required
+                                step="0.01"
+                                min="0.01"
+                            >
+                        </div>
+                        <small class="cadastro-help-text">
+                            Informe o preço de venda por tonelada.
+                        </small>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="quantidade_ton" class="form-label">
+                            Quantidade disponível (toneladas) <span>*</span>
+                        </label>
+
+                        <div class="cadastro-input-icon">
+                            <i class="bi bi-boxes"></i>
+                            <input
+                                type="number"
+                                name="quantidade_ton"
+                                id="quantidade_ton"
+                                class="form-control"
+                                placeholder="Ex.: 10"
+                                required
+                                step="0.1"
+                                min="0.1"
+                            >
+                        </div>
+                        <small class="cadastro-help-text">
+                            Indique quantas toneladas tem disponíveis.
+                        </small>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="cadastro-section-divider"></div>
+
+            <!-- LOCALIZAÇÃO -->
+            <div class="cadastro-section">
+                <div class="cadastro-section-title">
+                    <span class="cadastro-section-number">03</span>
+                    <div>
+                        <h5>Localização</h5>
+                        <p>Informe a província onde o produto está disponível.</p>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <label for="regiao" class="form-label">
+                            Região / Província <span>*</span>
+                        </label>
+
+                        <div class="cadastro-input-icon">
+                            <i class="bi bi-geo-alt"></i>
+                            <select
+                                name="regiao"
+                                id="regiao"
+                                class="form-select"
+                                required
+                            >
+                                <option value="">Selecione a província</option>
+                                <option value="Huíla">Huíla</option>
+                                <option value="Luanda">Luanda</option>
+                                <option value="Benguela">Benguela</option>
+                                <option value="Huambo">Huambo</option>
+                                <option value="Bié">Bié</option>
+                                <option value="Namibe">Namibe</option>
+                                <option value="Cuanza Sul">Cuanza Sul</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOTÕES -->
+            <div class="cadastro-form-footer">
+
+                <a href="index.php?route=produtos"
+                   class="btn btn-cadastro-cancelar">
+                    <i class="bi bi-arrow-left me-2"></i>
+                    Voltar
+                </a>
+
+                <button type="submit" class="btn btn-success btn-cadastro-submit">
+                    <i class="bi bi-check-circle me-2"></i>
+                    Cadastrar Produto
+                </button>
+
+            </div>
+
+        </form>
+    </div>
+
+    <!-- NOTA INFORMATIVA -->
+    <div class="cadastro-info">
+        <i class="bi bi-info-circle"></i>
+        <p>
+            Antes de publicar, confirme se o preço, a quantidade e a localização
+            do produto estão corretos.
+        </p>
+    </div>
+
 </div>
 
 <?php require_once __DIR__ . '/../partials/footer.php'; ?>

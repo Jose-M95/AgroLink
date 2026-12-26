@@ -1,0 +1,1557 @@
+
+/* =========================================
+   AGROLINK - IDENTIDADE VISUAL
+   ========================================= */
+
+:root {
+    --agro-primary: #198754;
+    --agro-primary-dark: #146c43;
+    --agro-primary-light: #e9f5ee;
+    --agro-text: #24332b;
+    --agro-muted: #718078;
+    --agro-background: #f6f9f7;
+    --agro-border: #e5ece7;
+    --agro-radius: 14px;
+}
+
+/* Fundo e tipografia */
+
+body {
+    background-color: var(--agro-background);
+    color: var(--agro-text);
+}
+
+/* Títulos */
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--agro-text);
+}
+
+/* Cartões */
+
+.card {
+    border: 1px solid var(--agro-border);
+    border-radius: var(--agro-radius);
+    box-shadow: 0 3px 12px rgba(25, 60, 40, 0.04);
+}
+
+/* Botões */
+
+.btn-success {
+    background-color: var(--agro-primary);
+    border-color: var(--agro-primary);
+    font-weight: 600;
+    border-radius: 9px;
+    transition: all 0.2s ease;
+}
+
+.btn-success:hover {
+    background-color: var(--agro-primary-dark);
+    border-color: var(--agro-primary-dark);
+    transform: translateY(-1px);
+}
+
+/* Campos de formulário */
+
+.form-control,
+.form-select {
+    border: 1px solid var(--agro-border);
+    border-radius: 9px;
+    padding: 10px 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--agro-primary);
+    box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.12);
+}
+
+/* Modais */
+
+.modal-content {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.modal-header {
+    padding: 18px 22px;
+}
+
+.modal-body {
+    padding: 24px;
+}
+
+.modal-footer {
+    padding: 16px 24px;
+    background-color: #f8faf9;
+}
+
+/* Links */
+
+a {
+    transition: color 0.2s ease;
+}
+
+/* Responsividade */
+
+@media (max-width: 767px) {
+    .card {
+        border-radius: 12px;
+    }
+
+    .modal-body {
+        padding: 18px;
+    }
+}
+
+/* =========================================
+   CARTÕES DE PRODUTOS
+   ========================================= */
+
+.hover-scale {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    overflow: hidden;
+}
+
+.hover-scale:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(25, 60, 40, 0.10);
+}
+
+.hover-scale .card-body {
+    padding: 20px;
+}
+
+.hover-scale h5 {
+    font-size: 1.1rem;
+    line-height: 1.4;
+}
+
+.hover-scale hr {
+    border-color: var(--agro-border);
+    opacity: 1;
+}
+
+.hover-scale .text-success {
+    color: var(--agro-primary-dark) !important;
+}
+
+.hover-scale .btn-success {
+    padding: 10px;
+    font-size: 0.95rem;
+}
+
+/* Botão de pesquisa */
+
+.card form .btn-primary {
+    background-color: var(--agro-primary);
+    border-color: var(--agro-primary);
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.card form .btn-primary:hover {
+    background-color: var(--agro-primary-dark);
+    border-color: var(--agro-primary-dark);
+}
+
+/* =========================================
+   AGROLINK - ACABAMENTO DOS CARTÕES
+   ========================================= */
+
+/* Estrutura dos cartões */
+.hover-scale {
+    position: relative;
+    border: 1px solid #e6eee8;
+    border-radius: 16px;
+    background: #ffffff;
+    overflow: hidden;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+}
+
+/* Linha decorativa superior */
+.hover-scale::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        #198754,
+        #70bd8d
+    );
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.hover-scale:hover {
+    transform: translateY(-4px);
+    border-color: #cce5d5;
+    box-shadow: 0 12px 28px rgba(25, 80, 48, 0.10);
+}
+
+.hover-scale:hover::before {
+    opacity: 1;
+}
+
+/* Espaçamento interno */
+.hover-scale .card-body {
+    padding: 22px;
+}
+
+/* Nome do produto */
+.hover-scale h5 {
+    color: #24332b;
+    font-size: 1.08rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+/* Descrição */
+.hover-scale p {
+    color: #718078;
+    line-height: 1.6;
+    min-height: 24px;
+}
+
+/* Separador */
+.hover-scale hr {
+    border-color: #e8eee9;
+    opacity: 1;
+}
+
+/* Preços */
+.hover-scale .fw-bold.text-success {
+    color: #16834f !important;
+    font-size: 1rem;
+}
+
+/* Botão comprar */
+.hover-scale .btn-success {
+    border-radius: 10px;
+    padding: 11px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+/* Melhor apresentação em telemóveis */
+@media (max-width: 576px) {
+    .hover-scale .card-body {
+        padding: 18px;
+    }
+
+    .hover-scale h5 {
+        font-size: 1rem;
+    }
+}
+
+/* Respeitar utilizadores que preferem menos animações */
+@media (prefers-reduced-motion: reduce) {
+    .hover-scale,
+    .hover-scale::before {
+        transition: none;
+    }
+}
+
+/* =========================================
+   AGROLINK - ÁREA DE FILTROS
+   ========================================= */
+
+.card:has(form[method="GET"]) {
+    border: 1px solid #e5ece7;
+    border-radius: 16px;
+    background: #ffffff;
+}
+
+.card:has(form[method="GET"]) .card-body {
+    padding: 24px;
+}
+
+/* Título dos filtros */
+.card:has(form[method="GET"]) h6 {
+    color: #24332b;
+    font-size: 1rem;
+    margin-bottom: 20px !important;
+}
+
+/* Campos de pesquisa */
+.card:has(form[method="GET"]) .form-control {
+    min-height: 46px;
+    background-color: #fbfdfb;
+    font-size: 0.9rem;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease,
+                background-color 0.2s ease;
+}
+
+.card:has(form[method="GET"]) .form-control:focus {
+    background-color: #ffffff;
+    border-color: #198754;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.10);
+}
+
+/* Botão de pesquisa */
+.card:has(form[method="GET"]) .btn-success {
+    min-height: 46px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+/* Adaptação para telemóveis */
+@media (max-width: 767px) {
+    .card:has(form[method="GET"]) .card-body {
+        padding: 18px;
+    }
+
+    .card:has(form[method="GET"]) .btn-success {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   AGROLINK - PÁGINA DE PRODUTOS
+   ========================================= */
+
+.produtos-hero {
+    background: linear-gradient(120deg, #e9f5ee 0%, #f7fbf8 65%, #ffffff 100%);
+    border: 1px solid #e0eee5;
+    border-radius: 20px;
+    padding: 34px;
+    overflow: hidden;
+}
+
+.produtos-hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.produtos-eyebrow {
+    display: inline-block;
+    color: #198754;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 12px;
+}
+
+.produtos-hero h1 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.produtos-hero p {
+    color: #718078;
+    max-width: 560px;
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+.btn-novo-produto {
+    padding: 13px 20px;
+    border-radius: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    box-shadow: 0 5px 14px rgba(25, 135, 84, 0.16);
+}
+
+.btn-novo-produto:hover {
+    transform: translateY(-2px);
+}
+
+/* FILTROS */
+
+.filtros-produtos {
+    border: 1px solid #e5ece7;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(25, 60, 40, 0.035);
+}
+
+.filtros-produtos .card-body {
+    padding: 25px;
+}
+
+.filtros-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 23px;
+}
+
+.filtros-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e9f5ee;
+    color: #198754;
+    border-radius: 12px;
+    font-size: 1.2rem;
+}
+
+.filtros-heading h5 {
+    font-size: 1rem;
+    font-weight: 750;
+    margin: 0 0 4px;
+}
+
+.filtros-heading p {
+    color: #819087;
+    font-size: 0.82rem;
+    margin: 0;
+}
+
+.filtros-produtos .form-label {
+    color: #526159;
+    font-size: 0.82rem;
+    font-weight: 650;
+    margin-bottom: 7px;
+}
+
+.filtros-produtos .form-control {
+    min-height: 46px;
+    font-size: 0.88rem;
+    background: #fbfdfb;
+}
+
+.input-icon-wrapper {
+    position: relative;
+}
+
+.input-icon-wrapper > i {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #829188;
+    z-index: 2;
+}
+
+.input-icon-wrapper .form-control {
+    padding-left: 38px;
+}
+
+.btn-filtrar {
+    min-height: 46px;
+    font-weight: 700;
+}
+
+/* TÍTULO DA LISTAGEM */
+
+.produtos-list-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.produtos-list-heading h4 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.produtos-list-heading p {
+    color: #819087;
+    font-size: 0.87rem;
+    margin-bottom: 0;
+}
+
+/* CARTÕES */
+
+.produto-card {
+    border: 1px solid #e7eee9;
+    border-radius: 17px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(25, 60, 40, 0.045);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(25, 60, 40, 0.09);
+}
+
+.produto-card-top {
+    min-height: 90px;
+    padding: 20px 22px 12px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    background: linear-gradient(120deg, #f0f8f3, #ffffff);
+}
+
+.produto-icon {
+    width: 51px;
+    height: 51px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e0f1e6;
+    color: #198754;
+    border-radius: 14px;
+    font-size: 1.55rem;
+}
+
+.produto-menu-btn {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #e5ece7;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #64736a;
+}
+
+.produto-menu-btn:hover {
+    background: #e9f5ee;
+    color: #198754;
+}
+
+.produto-card-content {
+    padding: 8px 22px 22px;
+}
+
+.produto-nome {
+    color: #24332b;
+    font-size: 1.12rem;
+    font-weight: 800;
+    margin-bottom: 9px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.produto-descricao {
+    color: #7b8981;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    min-height: 42px;
+    margin-bottom: 18px;
+}
+
+.produto-preco-area {
+    padding: 14px 15px;
+    background: #f3f9f5;
+    border: 1px solid #e5f1e9;
+    border-radius: 12px;
+    margin-bottom: 17px;
+}
+
+.produto-info-label {
+    display: block;
+    color: #718078;
+    font-size: 0.77rem;
+    margin-bottom: 5px;
+}
+
+.produto-preco {
+    color: #198754;
+    font-size: 1.45rem;
+    font-weight: 850;
+    letter-spacing: -0.5px;
+}
+
+.produto-preco small {
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.produto-detalhes {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-bottom: 19px;
+}
+
+.produto-detalhe-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.produto-detalhe-icon {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f3f6f4;
+    color: #198754;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.produto-detalhe-item small {
+    display: block;
+    color: #87938c;
+    font-size: 0.72rem;
+    margin-bottom: 2px;
+}
+
+.produto-detalhe-item strong {
+    display: block;
+    color: #34443a;
+    font-size: 0.87rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.btn-comprar-produto {
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+/* ESTADO SEM PRODUTOS */
+
+.empty-products {
+    background: #ffffff;
+    border: 1px dashed #d8e5dc;
+    border-radius: 18px;
+    text-align: center;
+    padding: 55px 25px;
+}
+
+.empty-products-icon {
+    width: 76px;
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 18px;
+    background: #e9f5ee;
+    color: #198754;
+    border-radius: 22px;
+    font-size: 2rem;
+}
+
+.empty-products h4 {
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin-bottom: 9px;
+}
+
+.empty-products p {
+    color: #819087;
+    max-width: 430px;
+    margin: 0 auto 15px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 767px) {
+    .produtos-hero {
+        padding: 24px 20px;
+        border-radius: 15px;
+    }
+
+    .produtos-hero-content {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .btn-novo-produto {
+        width: 100%;
+        text-align: center;
+    }
+
+    .filtros-produtos .card-body {
+        padding: 19px;
+    }
+
+    .produtos-list-heading h4 {
+        font-size: 1.1rem;
+    }
+
+    .produto-card-content {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .produto-card,
+    .btn-novo-produto {
+        transition: none;
+    }
+}
+
+/* =========================================
+   AGROLINK - CADASTRO DE PRODUTOS
+   ========================================= */
+
+.cadastro-produto-page {
+    max-width: 1050px;
+    margin: 10px auto 40px;
+}
+
+/* CABEÇALHO */
+
+.cadastro-page-heading {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    margin-bottom: 27px;
+}
+
+.cadastro-heading-icon {
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5f3e9;
+    color: #198754;
+    border-radius: 17px;
+    font-size: 1.8rem;
+}
+
+.cadastro-eyebrow {
+    display: block;
+    color: #198754;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 5px;
+}
+
+.cadastro-page-heading h1 {
+    color: #24332b;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 800;
+    letter-spacing: -0.7px;
+    margin: 0 0 5px;
+}
+
+.cadastro-page-heading p {
+    color: #7b8981;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+/* CARTÃO */
+
+.cadastro-produto-card {
+    background: #ffffff;
+    border: 1px solid #e5ece7;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(30, 65, 43, 0.055);
+    overflow: hidden;
+}
+
+.cadastro-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 30px;
+    background: linear-gradient(110deg, #f1f8f3, #ffffff);
+    border-bottom: 1px solid #eaf0ec;
+}
+
+.cadastro-card-header h4 {
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: #26382d;
+    margin-bottom: 5px;
+}
+
+.cadastro-card-header p {
+    color: #849087;
+    font-size: 0.84rem;
+    margin: 0;
+}
+
+.cadastro-required-note {
+    color: #829087;
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+
+/* SECÇÕES */
+
+.cadastro-produto-card form {
+    padding: 30px;
+}
+
+.cadastro-section-title {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 25px;
+}
+
+.cadastro-section-number {
+    width: 39px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: #e9f5ee;
+    color: #198754;
+    border-radius: 11px;
+    font-size: 0.82rem;
+    font-weight: 800;
+}
+
+.cadastro-section-title h5 {
+    color: #293a30;
+    font-size: 0.98rem;
+    font-weight: 800;
+    margin: 0 0 4px;
+}
+
+.cadastro-section-title p {
+    color: #89948d;
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+.cadastro-section-divider {
+    height: 1px;
+    background: #edf1ee;
+    margin: 29px 0;
+}
+
+/* CAMPOS */
+
+.cadastro-produto-card .form-label {
+    color: #3b4b41;
+    font-size: 0.84rem;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.cadastro-produto-card .form-label span {
+    color: #dc3545;
+}
+
+.cadastro-produto-card .form-control,
+.cadastro-produto-card .form-select {
+    min-height: 49px;
+    border: 1px solid #dfe8e2;
+    border-radius: 10px;
+    background-color: #fbfdfb;
+    color: #34443a;
+    font-size: 0.88rem;
+    padding: 11px 13px;
+    box-shadow: none;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease,
+                background-color 0.2s ease;
+}
+
+.cadastro-produto-card .form-control::placeholder {
+    color: #a0aaa3;
+}
+
+.cadastro-produto-card .form-control:focus,
+.cadastro-produto-card .form-select:focus {
+    border-color: #198754;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.11);
+}
+
+.cadastro-input-icon {
+    position: relative;
+}
+
+.cadastro-input-icon > i {
+    position: absolute;
+    z-index: 2;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #82948a;
+    pointer-events: none;
+}
+
+.cadastro-input-icon .form-control,
+.cadastro-input-icon .form-select {
+    padding-left: 41px;
+}
+
+.cadastro-textarea {
+    min-height: 115px !important;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.cadastro-help-text {
+    display: block;
+    color: #929d95;
+    font-size: 0.74rem;
+    margin-top: 7px;
+}
+
+/* RODAPÉ E BOTÕES */
+
+.cadastro-form-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    border-top: 1px solid #edf1ee;
+    margin-top: 32px;
+    padding-top: 24px;
+}
+
+.btn-cadastro-cancelar {
+    padding: 12px 20px;
+    color: #65736a;
+    background: #f1f4f2;
+    border: 1px solid #e5ebe6;
+    border-radius: 10px;
+    font-size: 0.86rem;
+    font-weight: 700;
+}
+
+.btn-cadastro-cancelar:hover {
+    background: #e8eeea;
+    color: #34443a;
+}
+
+.btn-cadastro-submit {
+    padding: 12px 23px;
+    border-radius: 10px;
+    font-size: 0.86rem;
+    font-weight: 750;
+    box-shadow: 0 5px 13px rgba(25, 135, 84, 0.14);
+}
+
+.btn-cadastro-submit:hover {
+    transform: translateY(-1px);
+}
+
+/* NOTA INFORMATIVA */
+
+.cadastro-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin-top: 17px;
+    padding: 15px 18px;
+    background: #f0f7f2;
+    border: 1px solid #e0eee4;
+    border-radius: 12px;
+    color: #198754;
+}
+
+.cadastro-info i {
+    margin-top: 2px;
+}
+
+.cadastro-info p {
+    color: #64766a;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* TELEMÓVEIS */
+
+@media (max-width: 767px) {
+    .cadastro-produto-page {
+        margin-top: 5px;
+    }
+
+    .cadastro-page-heading {
+        gap: 13px;
+    }
+
+    .cadastro-heading-icon {
+        width: 49px;
+        height: 49px;
+        font-size: 1.4rem;
+        border-radius: 13px;
+    }
+
+    .cadastro-page-heading p {
+        font-size: 0.82rem;
+    }
+
+    .cadastro-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 21px;
+    }
+
+    .cadastro-produto-card form {
+        padding: 22px 19px;
+    }
+
+    .cadastro-form-footer {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .cadastro-form-footer .btn {
+        width: 100%;
+    }
+
+    .cadastro-section-divider {
+        margin: 24px 0;
+    }
+}
+
+/* =========================================
+   AGROLINK - DASHBOARD EMPRESA
+   ========================================= */
+
+.dashboard-empresa {
+    max-width: 1500px;
+    padding: 10px 20px 40px;
+}
+
+/* CABEÇALHO */
+
+.dashboard-welcome {
+    padding: 30px 32px;
+    background: linear-gradient(115deg, #eaf5ed 0%, #f7fbf8 60%, #ffffff 100%);
+    border: 1px solid #e1ede4;
+    border-radius: 19px;
+}
+
+.dashboard-welcome-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.dashboard-eyebrow {
+    color: #198754;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.dashboard-welcome h1 {
+    color: #25382d;
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+    font-weight: 850;
+    letter-spacing: -0.8px;
+    margin: 8px 0 6px;
+}
+
+.dashboard-welcome p {
+    color: #78877e;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.dashboard-user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.dashboard-date,
+.dashboard-role {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: 9px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.dashboard-date {
+    color: #198754;
+    background: #e1f1e6;
+}
+
+.dashboard-role {
+    color: #356fc1;
+    background: #e8f0fc;
+}
+
+/* CARTÕES ESTATÍSTICOS */
+
+.dashboard-stat-card {
+    height: 100%;
+    min-height: 190px;
+    padding: 23px;
+    background: #ffffff;
+    border: 1px solid #e7eee9;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(25, 60, 40, 0.035);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dashboard-stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(25, 60, 40, 0.08);
+}
+
+.stat-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.stat-icon {
+    width: 49px;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    font-size: 1.45rem;
+}
+
+.stat-label {
+    color: #87938b;
+    font-size: 0.67rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.dashboard-stat-card h2 {
+    color: #25382d;
+    font-size: 2rem;
+    font-weight: 850;
+    margin: 0 0 3px;
+}
+
+.dashboard-stat-card > p {
+    color: #718078;
+    font-size: 0.86rem;
+    margin-bottom: 16px;
+}
+
+.stat-footer {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #87938b;
+    font-size: 0.75rem;
+    text-decoration: none;
+}
+
+a.stat-footer:hover {
+    text-decoration: underline;
+}
+
+.stat-blue .stat-icon {
+    background: #e9f1ff;
+    color: #3478d4;
+}
+
+.stat-orange .stat-icon {
+    background: #fff5df;
+    color: #e3a52c;
+}
+
+.stat-green .stat-icon {
+    background: #e7f5ed;
+    color: #198754;
+}
+
+.stat-cyan .stat-icon {
+    background: #e5f8fa;
+    color: #1da9b7;
+}
+
+.stat-blue .stat-footer { color: #3478d4; }
+.stat-orange .stat-footer { color: #c18a20; }
+.stat-green .stat-footer { color: #198754; }
+.stat-cyan .stat-footer { color: #1da9b7; }
+
+/* PAINÉIS */
+
+.dashboard-panel {
+    height: auto;
+    background: #ffffff;
+    border: 1px solid #e7eee9;
+    border-radius: 17px;
+    box-shadow: 0 4px 16px rgba(25, 60, 40, 0.04);
+    overflow: hidden;
+}
+
+.dashboard-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 23px 24px;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.dashboard-panel-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.panel-title-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8f5ed;
+    color: #198754;
+    border-radius: 11px;
+    font-size: 1.15rem;
+}
+
+.panel-icon-orange {
+    background: #fff5df;
+    color: #e3a52c;
+}
+
+.panel-icon-purple {
+    background: #f0ebfc;
+    color: #8062c7;
+}
+
+.dashboard-panel-title h4 {
+    color: #2b3b31;
+    font-size: 0.98rem;
+    font-weight: 800;
+    margin: 0 0 4px;
+}
+
+.dashboard-panel-title p {
+    color: #8a968e;
+    font-size: 0.76rem;
+    margin: 0;
+}
+
+.btn-panel-action {
+    border-radius: 9px;
+    padding: 8px 13px;
+    font-size: 0.77rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.dashboard-panel-body {
+    padding: 20px 24px;
+}
+
+/* TABELA DE PEDIDOS */
+
+.dashboard-orders-table {
+    margin-bottom: 0;
+}
+
+.dashboard-orders-table thead th {
+    padding: 13px 12px;
+    background: #f7f9f7;
+    color: #718078;
+    border-bottom: 1px solid #e8eee9;
+    font-size: 0.72rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.dashboard-orders-table tbody td {
+    padding: 16px 12px;
+    border-bottom: 1px solid #edf1ee;
+    font-size: 0.8rem;
+}
+
+.dashboard-orders-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.order-product-name {
+    color: #304137;
+    font-weight: 750;
+    margin-bottom: 4px;
+}
+
+.order-quantity {
+    color: #8b978f;
+    font-size: 0.72rem;
+}
+
+.order-value {
+    color: #198754;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.order-date {
+    color: #829087;
+    font-size: 0.75rem !important;
+    white-space: nowrap;
+}
+
+.btn-order-view {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f5f1;
+    color: #198754;
+    border: 0;
+    border-radius: 9px;
+}
+
+.btn-order-view:hover {
+    background: #198754;
+    color: #ffffff;
+}
+
+/* ESTADOS DOS PEDIDOS */
+
+.dashboard-orders-table .badge {
+    padding: 6px 9px;
+    border-radius: 6px;
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+/* AÇÕES RÁPIDAS */
+
+.quick-actions {
+    padding: 8px 17px 16px;
+}
+
+.quick-action {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 9px;
+    border-bottom: 1px solid #f0f3f0;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.quick-action:last-child {
+    border-bottom: none;
+}
+
+.quick-action:hover {
+    background: #f7faf8;
+    border-radius: 10px;
+}
+
+.quick-action-icon {
+    width: 39px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 11px;
+    font-size: 1.1rem;
+}
+
+.action-green {
+    color: #198754;
+    background: #e8f5ed;
+}
+
+.action-blue {
+    color: #3478d4;
+    background: #e9f1ff;
+}
+
+.action-orange {
+    color: #d99a25;
+    background: #fff5df;
+}
+
+.action-cyan {
+    color: #1da9b7;
+    background: #e5f8fa;
+}
+
+.quick-action-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.quick-action-text strong {
+    display: block;
+    color: #35453b;
+    font-size: 0.81rem;
+    font-weight: 750;
+    margin-bottom: 3px;
+}
+
+.quick-action-text small {
+    display: block;
+    color: #919c94;
+    font-size: 0.7rem;
+}
+
+.quick-arrow {
+    color: #a2ada5;
+    font-size: 0.8rem;
+}
+
+/* RESUMO RÁPIDO */
+
+.summary-list {
+    padding: 5px 23px 17px;
+}
+
+.summary-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 0;
+    border-bottom: 1px solid #edf1ee;
+    font-size: 0.79rem;
+}
+
+.summary-item:last-child {
+    border-bottom: none;
+}
+
+.summary-item span {
+    color: #7b8981;
+}
+
+.summary-item span i {
+    color: #198754;
+    margin-right: 7px;
+}
+
+.summary-item strong {
+    color: #304137;
+    font-weight: 800;
+}
+
+.summary-item .summary-orange {
+    color: #d99a25;
+}
+
+.summary-item .summary-cyan {
+    color: #1da9b7;
+}
+
+/* ESTADO VAZIO */
+
+.dashboard-empty {
+    padding: 35px 15px;
+    text-align: center;
+}
+
+.empty-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    border-radius: 18px;
+    background: #f0f6f2;
+    color: #198754;
+    font-size: 1.8rem;
+}
+
+.dashboard-empty h5 {
+    color: #304137;
+    font-size: 0.98rem;
+    font-weight: 800;
+}
+
+.dashboard-empty p {
+    color: #87938b;
+    font-size: 0.81rem;
+    max-width: 340px;
+    margin: 8px auto 17px;
+    line-height: 1.6;
+}
+
+.dashboard-empty .btn {
+    border-radius: 9px;
+    padding: 10px 17px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 767px) {
+    .dashboard-empresa {
+        padding: 5px 12px 30px;
+    }
+
+    .dashboard-welcome {
+        padding: 23px 19px;
+    }
+
+    .dashboard-welcome-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-user-info {
+        width: 100%;
+    }
+
+    .dashboard-date,
+    .dashboard-role {
+        justify-content: center;
+        flex: 1;
+    }
+
+    .dashboard-panel-header {
+        padding: 19px 16px;
+    }
+
+    .dashboard-panel-body {
+        padding: 15px;
+    }
+
+    .dashboard-panel-title p {
+        max-width: 190px;
+    }
+
+    .dashboard-orders-table thead th,
+    .dashboard-orders-table tbody td {
+        padding: 12px 9px;
+        font-size: 0.72rem;
+    }
+
+    .dashboard-stat-card {
+        min-height: 170px;
+        padding: 18px;
+    }
+
+    .dashboard-stat-card h2 {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .dashboard-user-info {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .btn-panel-action {
+        padding: 7px 9px;
+        font-size: 0.7rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dashboard-stat-card,
+    .quick-action {
+        transition: none;
+    }
+}
